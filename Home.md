@@ -6,8 +6,8 @@ University of Illinois students should use the CS241-specific coursebook -
 
 http://cs341.cs.illinois.edu/coursebook/index.html
 
-Contents
-0. Introduction
+# Contents
+## 0. Introduction
 [[Informal Glossary]]
 [[Programming Tricks, Part 1 ]]
 [[System Programming Short Stories and Songs ]]
