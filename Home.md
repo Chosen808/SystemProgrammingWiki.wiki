@@ -8,10 +8,10 @@ http://cs341.cs.illinois.edu/coursebook/index.html
 
 # Contents
 ## 0. Introduction
-[[Informal Glossary]]
-[[Programming Tricks, Part 1 ]]
-[[System Programming Short Stories and Songs ]]
-[[Systems Programming Bugs in Industry]]
+* [[Informal Glossary]]
+* [[Programming Tricks, Part 1 ]]
+* [[System Programming Short Stories and Songs ]]
+* [[Systems Programming Bugs in Industry]]
 1. Learning C
 [[C Programming, Part 1: Introduction]]
 [[C Programming, Part 2: Text Input And Output]]
